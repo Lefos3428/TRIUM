@@ -6,9 +6,12 @@
 
           <h3>Les membres</h3>
           <ul>
-            <li><strong>Lydie</strong> — chanteuse</li>
-            <li><strong>Séb</strong> — guitariste & chanteur (séquences)</li>
-            <li><strong>Nico</strong> — son & éclairage</li>
+            <?php
+            $controleurMembres = new ControleurMembres();
+            $membres = $controleurMembres->afficherLesMembres();
+            foreach ($membres as $membre): ?>
+              <li><strong><?= htmlspecialchars($membre->nomMembre) ?></strong> — <?= htmlspecialchars($membre->instruments ?? '') ?></li>
+            <?php endforeach; ?>
           </ul>
 
           <p>Nous proposons environ 2h30 de reprises, idéales pour cafés-concerts, apéro-concerts, comités des fêtes, campings et soirées privées.</p>

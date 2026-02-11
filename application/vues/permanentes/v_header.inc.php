@@ -11,7 +11,10 @@ require_once 'configs/chemins.class.php';
   <link rel="stylesheet" href="<?= Chemins::STYLES ?>style.css">
 </head>
 <body>
-
+  <div id="fb-root"></div>
+    <script async defer crossorigin="anonymous"
+      src="https://connect.facebook.net/fr_FR/sdk.js#xfbml=1&version=v18.0">
+    </script>
   <header class="site-header">
     <div class="container header-inner">
       <img src="<?= Chemins::IMAGES ?>trium.jpg" alt="Logo du Groupe" class="group-logo">
@@ -19,7 +22,7 @@ require_once 'configs/chemins.class.php';
         <ul>
           <li><a href="#about">À propos</a></li>
           <li><a href="#dates">Dates</a></li>
-          <li><a href="#blog">Blog</a></li>
+          <li><a href="#actualites">Actualités</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>

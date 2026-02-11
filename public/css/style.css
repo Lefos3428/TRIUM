@@ -103,3 +103,10 @@ section h2 { color:#ff2a2a; text-align:center; font-size:2rem; margin-bottom:40p
 
 /* ===== Footer ===== */
 footer { text-align:center; padding:20px; border-top:3px solid #ff2a2a; margin-top:40px; }
+
+/* Plugin Facebook centré */
+.fb-page {
+  margin-left: 27%;
+  border-radius: 10px; /* Rounded corners */
+  overflow: hidden; /* Ensure corners are rounded */
+}
